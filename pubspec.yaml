@@ -1,0 +1,59 @@
+name: date_ping
+description: A privacy-focused, offline-first product expiry tracker.
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Local Storage
+  sqflite: ^2.3.3
+  path: ^1.9.0
+
+  # State Management
+  provider: ^6.1.2
+
+  # Local Notifications
+  flutter_local_notifications: ^17.2.4
+  timezone: ^0.9.4
+
+  # Barcode Scanning
+  mobile_scanner: ^5.2.3
+
+  # OCR
+  google_mlkit_text_recognition: ^0.13.1
+
+  # Image Picker
+  image_picker: ^1.1.2
+
+  # Date Formatting
+  intl: ^0.19.0
+
+  # Animations
+  flutter_animate: ^4.5.0
+
+  # Google Fonts
+  google_fonts: ^6.2.1
+
+  # HTTP for barcode product lookup (optional, gracefully degrades offline)
+  http: ^1.2.2
+
+  # App Info
+  package_info_plus: ^8.1.3
+
+  # Icons
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
